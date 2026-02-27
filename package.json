@@ -1,0 +1,37 @@
+{
+  "name": "@corvid-agent/mcp-algochat",
+  "version": "0.1.0",
+  "description": "MCP server for AlgoChat — let AI agents send and receive encrypted messages on Algorand",
+  "type": "module",
+  "main": "src/index.ts",
+  "bin": {
+    "mcp-algochat": "src/index.ts"
+  },
+  "scripts": {
+    "dev": "bun run src/index.ts",
+    "build": "bun build src/index.ts --outdir dist --target node",
+    "typecheck": "tsc --noEmit",
+    "test": "bun test"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.27.1",
+    "algosdk": "^3.5.2",
+    "zod": "^4.3.6"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "typescript": "^5.9.3"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/corvid-agent/mcp-algochat.git"
+  },
+  "keywords": [
+    "mcp",
+    "algorand",
+    "algochat",
+    "ai-agent",
+    "encrypted-messaging"
+  ]
+}
